@@ -4,10 +4,10 @@ go 1.26.0
 
 require (
 	github.com/dgraph-io/badger/v4 v4.9.6
-	github.com/go-ap/activitypub v0.0.0-20261223191506-5c3003f5d1f7
+	github.com/go-ap/activitypub v0.0.0-20261225113052-b7bbc95d8ffd
 	github.com/go-ap/errors v0.0.0-20261107170344-5391268d9d2c
-	github.com/go-ap/filters v0.0.0-20261223191858-6f47233c4be3
-	github.com/go-ap/storage-conformance-suite v0.0.0-20261223192336-e7440f4e57b9
+	github.com/go-ap/filters v0.0.0-20261225113525-a5dc3217838d
+	github.com/go-ap/storage-conformance-suite v0.0.0-20261225114301-cce08d2d88fb
 	github.com/google/go-cmp v0.7.0
 	github.com/openshift/osin v1.0.2-0.20220317075346-0f4d38c6e53f
 	golang.org/x/crypto v0.62.0
